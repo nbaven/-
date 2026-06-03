@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Free Social Media Downloader</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="panel">
+        <div class="brand">
+          <span class="mark">FD</span>
+          <div>
+            <h1>Free Social Media Downloader</h1>
+            <p>Download public videos or cover images from supported social URLs.</p>
+          </div>
+        </div>
+
+        <form id="download-form" class="form">
+          <label for="url">Social media URL</label>
+          <div class="url-row">
+            <input id="url" name="url" type="url" placeholder="https://www.youtube.com/watch?v=..." required>
+            <button type="submit">Download</button>
+          </div>
+
+          <div class="mode-row" role="radiogroup" aria-label="Download type">
+            <label>
+              <input type="radio" name="kind" value="video" checked>
+              <span>Video</span>
+            </label>
+            <label>
+              <input type="radio" name="kind" value="thumbnail">
+              <span>Thumbnail</span>
+            </label>
+          </div>
+        </form>
+
+        <section class="status" aria-live="polite">
+          <div class="status-top">
+            <strong id="status-label">Ready</strong>
+            <span id="progress-label">0%</span>
+          </div>
+          <div class="progress">
+            <span id="progress-bar"></span>
+          </div>
+          <a id="file-link" class="file-link" href="#" hidden>Download file</a>
+          <pre id="logs"></pre>
+        </section>
+      </section>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "free-social-media-downloader",
+  "version": "0.1.0",
+  "description": "A free self-hosted web app for downloading public social media videos and thumbnails with yt-dlp.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "NODE_ENV=development node src/server.js",
+    "check": "node --check src/server.js && node --check src/downloader.js && node --check src/taskStore.js"
+  },
+  "keywords": [
+    "video-downloader",
+    "social-media",
+    "youtube",
+    "tiktok",
+    "instagram",
+    "yt-dlp"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
